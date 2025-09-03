@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "u-admin-1",
+      "name": "Alice Admin",
+      "email": "alice.admin@example.com",
+      "role": "admin",
+      "passwordHash": "4de3e912640889332c5824cf44ad62508917cd0ac573d10079eec66112227e256918f9b0bfc17ad584b280ee5b7ba4e92ecf1875468283eeddf2ec9f75e9a521",
+      "passwordSalt": "d6d96336866df8a32fee3c1b975c3c3b"
+    },
+    {
+      "id": "u-admin-2",
+      "name": "Bob Admin",
+      "email": "bob.admin@example.com",
+      "role": "admin",
+      "passwordHash": "208c3dd47aaf6b73c6f9a4f2532ebfd163603a6ec88e495e35bba019029a1324e32aac70b0aa434b987fe2b756398bae8cec9de75c4293ae9e9bcb6d26842305",
+      "passwordSalt": "28e33514c8a5eba922ae955aef491584"
+    },
+    {
+      "id": "u-sales-1",
+      "name": "Sally Sales",
+      "email": "sally.sales@example.com",
+      "role": "sales",
+      "passwordHash": "68f750f5a39a35beb0d730e10194c496a16a79332f45a653eb21f0bacc26abb3e1e4c24508bdf501f89c623fa40e1f3d1df1dc4be058f3dcdb916ca6b861e2b0",
+      "passwordSalt": "1844450773c74c4bc0dc64701321159c"
+    },
+    {
+      "id": "u-sales-2",
+      "name": "Sam Sales",
+      "email": "sam.sales@example.com",
+      "role": "sales",
+      "passwordHash": "f981dadda8f7c7e4787c0c2e8d0f029adc7b2856aa402e4867c3f87a022c5606656c0f560061951251f4c7129fcea60e55939cf09e058c6a7954a8241a768b85",
+      "passwordSalt": "e0cfad451bdd451a76aa2b363dd481a2"
+    },
+    {
+      "id": "u-sales-3",
+      "name": "Sid Sales",
+      "email": "sid.sales@example.com",
+      "role": "sales",
+      "passwordHash": "643fc69b30996cd0acdc9fefbfb27c835dabfd464410dd381b46a9895df50386be9d50adbb5684c36f212bad6aefe6d016877b394840cdf12b23b8a3916ea377",
+      "passwordSalt": "a41cbb45623ffa5d01ed74e1d80fe2e8"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "categories": [
+    {
+      "id": "patterns",
+      "name": "Patterns",
+      "basePrice": 0,
+      "isActive": true,
+      "options": [
+        {
+          "id": "solid",
+          "name": "Solid",
+          "priceModifier": 25,
+          "isActive": true
+        },
+        {
+          "id": "striped",
+          "name": "Striped",
+          "priceModifier": 30,
+          "isActive": true
+        },
+        {
+          "id": "plaid",
+          "name": "Plaid",
+          "priceModifier": 35,
+          "isActive": true
+        },
+        {
+          "id": "floral",
+          "name": "Floral",
+          "priceModifier": 40,
+          "isActive": true
+        },
+        {
+          "id": "geometric",
+          "name": "Geometric",
+          "priceModifier": 45,
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "name": "Colors",
+      "basePrice": 0,
+      "isActive": true,
+      "options": [
+        {
+          "id": "white",
+          "name": "White",
+          "priceModifier": 0,
+          "isActive": true
+        },
+        {
+          "id": "black",
+          "name": "Black",
+          "priceModifier": 0,
+          "isActive": true
+        },
+        {
+          "id": "navy",
+          "name": "Navy Blue",
+          "priceModifier": 2,
+          "isActive": true
+        },
+        {
+          "id": "red",
+          "name": "Red",
+          "priceModifier": 3,
+          "isActive": true
+        },
+        {
+          "id": "green",
+          "name": "Forest Green",
+          "priceModifier": 3,
+          "isActive": true
+        },
+        {
+          "id": "purple",
+          "name": "Purple",
+          "priceModifier": 5,
+          "isActive": true
+        },
+        {
+          "id": "custom",
+          "name": "Custom Color",
+          "priceModifier": 15,
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "sizes",
+      "name": "Sizes",
+      "basePrice": 0,
+      "isActive": true,
+      "options": [
+        {
+          "id": "xs",
+          "name": "Extra Small (XS)",
+          "priceModifier": -5,
+          "isActive": true
+        },
+        {
+          "id": "s",
+          "name": "Small (S)",
+          "priceModifier": 0,
+          "isActive": true
+        },
+        {
+          "id": "m",
+          "name": "Medium (M)",
+          "priceModifier": 0,
+          "isActive": true
+        },
+        {
+          "id": "l",
+          "name": "Large (L)",
+          "priceModifier": 5,
+          "isActive": true
+        },
+        {
+          "id": "xl",
+          "name": "Extra Large (XL)",
+          "priceModifier": 10,
+          "isActive": true
+        },
+        {
+          "id": "xxl",
+          "name": "XX Large (XXL)",
+          "priceModifier": 15,
+          "isActive": true
+        },
+        {
+          "id": "custom",
+          "name": "Custom Size",
+          "priceModifier": 25,
+          "isActive": true
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "name": "Materials",
+      "basePrice": 0,
+      "isActive": true,
+      "options": [
+        {
+          "id": "cotton",
+          "name": "Cotton",
+          "priceModifier": 0,
+          "isActive": true
+        },
+        {
+          "id": "polyester",
+          "name": "Polyester",
+          "priceModifier": -3,
+          "isActive": true
+        },
+        {
+          "id": "silk",
+          "name": "Silk",
+          "priceModifier": 50,
+          "isActive": true
+        },
+        {
+          "id": "linen",
+          "name": "Linen",
+          "priceModifier": 20,
+          "isActive": true
+        },
+        {
+          "id": "wool",
+          "name": "Wool",
+          "priceModifier": 35,
+          "isActive": true
+        },
+        {
+          "id": "blend",
+          "name": "Cotton-Poly Blend",
+          "priceModifier": 5,
+          "isActive": true
+        }
+      ]
+    }
+  ]
+}

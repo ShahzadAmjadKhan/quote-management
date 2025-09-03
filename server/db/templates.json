@@ -1,0 +1,36 @@
+{
+  "templates": [
+    {
+      "id": "template-1",
+      "name": "Standard Business Template",
+      "description": "Professional template for standard business quotations",
+      "companyLogo": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=200&h=80&fit=crop",
+      "companyName": "Your Company Name",
+      "companyAddress": "123 Business Ave, Suite 100\nCity, State 12345",
+      "companyPhone": "+1 (555) 123-4567",
+      "companyEmail": "contact@yourcompany.com",
+      "terms": "Payment terms: Net 30 days\nPrices valid for 30 days\nAll sales final",
+      "footerText": "Thank you for your business!",
+      "isDefault": true,
+      "createdBy": "Admin",
+      "createdAt": "2024-01-01",
+      "usageCount": 15
+    },
+    {
+      "id": "template-2",
+      "name": "Premium Services Template",
+      "description": "Elegant template for premium service offerings",
+      "companyLogo": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=200&h=80&fit=crop",
+      "companyName": "Premium Services Inc.",
+      "companyAddress": "456 Luxury Blvd\nPremium City, State 54321",
+      "companyPhone": "+1 (555) 987-6543",
+      "companyEmail": "premium@services.com",
+      "terms": "Payment terms: 50% deposit, 50% on completion\nPrices include premium service guarantee\nRevisions included in price",
+      "footerText": "Exceeding expectations, delivering excellence.",
+      "isDefault": false,
+      "createdBy": "Sales Team",
+      "createdAt": "2024-01-10",
+      "usageCount": 8
+    }
+  ]
+}
